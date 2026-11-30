@@ -47,14 +47,3 @@ Building reliable, fault-tolerant distributed systems with **Java, Spring Boot &
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-<div align="center">
-
-### 📊 GitHub Activity
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GururajBiradar001&show_icons=true&theme=tokyonight&hide_border=true" alt="Gururaj's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GururajBiradar001&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
